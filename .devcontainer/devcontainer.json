@@ -1,0 +1,22 @@
+{
+  "name": "Cloud PC Linux",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {
+      "password": "vcode",
+      "webPort": "6080"
+    }
+  },
+  "hostRequirements": {
+    "cpus": 4
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {
+      "label": "Desktop",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
